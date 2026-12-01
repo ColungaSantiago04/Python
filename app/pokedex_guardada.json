@@ -1,0 +1,55 @@
+[
+    {
+        "id": 488,
+        "nombre": "cresselia",
+        "tipos": [
+            "psychic"
+        ],
+        "altura_m": 1.5,
+        "peso_kg": 85.6,
+        "estadisticas": {
+            "hp": 120,
+            "attack": 70,
+            "defense": 110,
+            "special-attack": 75,
+            "special-defense": 120,
+            "speed": 85
+        }
+    },
+    {
+        "id": 448,
+        "nombre": "lucario",
+        "tipos": [
+            "fighting",
+            "steel"
+        ],
+        "altura_m": 1.2,
+        "peso_kg": 54.0,
+        "estadisticas": {
+            "hp": 70,
+            "attack": 110,
+            "defense": 70,
+            "special-attack": 115,
+            "special-defense": 70,
+            "speed": 90
+        }
+    },
+    {
+        "id": 1,
+        "nombre": "bulbasaur",
+        "tipos": [
+            "grass",
+            "poison"
+        ],
+        "altura_m": 0.7,
+        "peso_kg": 6.9,
+        "estadisticas": {
+            "hp": 45,
+            "attack": 49,
+            "defense": 49,
+            "special-attack": 65,
+            "special-defense": 65,
+            "speed": 45
+        }
+    }
+]
